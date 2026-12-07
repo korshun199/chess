@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="108" fill="#4A2E1E" />
+  <rect x="44" y="44" width="424" height="424" rx="56" fill="#2E1A0F" />
+  <clipPath id="boardClip">
+    <rect x="56" y="56" width="400" height="400" rx="44" />
+  </clipPath>
+  <g clip-path="url(#boardClip)">
+    <rect x="56" y="56" width="200" height="200" fill="#F0D9B5" />
+    <rect x="256" y="56" width="200" height="200" fill="#B58863" />
+    <rect x="56" y="256" width="200" height="200" fill="#B58863" />
+    <rect x="256" y="256" width="200" height="200" fill="#F0D9B5" />
+  </g>
+  <!-- Warm Chess King Emblem -->
+  <g transform="translate(86, 86) scale(7.55)" fill="#FFFDF8" stroke="#2A1B12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22.5 11.63V6M20 8h5" fill="none" stroke-width="2.1" />
+    <path d="M22.5 25s4.5-7.5 3-10.5c0 0-1-2.5-3-2.5s-3 2.5-3 2.5c-1.5 3 3 10.5 3 10.5" />
+    <path d="M11.5 37c5.5 3.5 15.5 3.5 21 0v-7s9-4.5 6-10.5c-4-6.5-13.5-3.5-16 4V27v-3.5c-3.5-7.5-13-10.5-16-4-3 6 5 10 5 10V37z" />
+    <path d="M11.5 30c5.5-3 15.5-3 21 0m-21 3.5c5.5-3 15.5-3 21 0" fill="none" stroke-width="1.35" />
+  </g>
+</svg>
